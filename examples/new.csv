@@ -1,0 +1,4 @@
+note,region,item_id,price,updated_at,active
+,west,102,7.10,2026-11-05T17:00:00Z,true
+\N,west,101,12.300,2026-11-05T17:00:00Z,TRUE
+new listing,east,104,2.50,2026-11-05T17:00:00Z,true

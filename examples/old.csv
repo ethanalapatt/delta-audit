@@ -1,0 +1,4 @@
+region,item_id,price,updated_at,active,note
+west,101,12.30,2026-11-05T09:00:00-08:00,true,\N
+west,102,7.10,2026-11-05T17:00:00Z,true,\N
+west,103,9.99,2026-11-05T17:00:00Z,false,retired

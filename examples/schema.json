@@ -1,0 +1,11 @@
+{
+  "keys": ["region", "item_id"],
+  "columns": [
+    {"name": "region", "type": "text"},
+    {"name": "item_id", "type": "integer"},
+    {"name": "price", "type": "decimal", "precision": 10, "scale": 2},
+    {"name": "updated_at", "type": "timestamp"},
+    {"name": "active", "type": "boolean"},
+    {"name": "note", "type": "text"}
+  ]
+}

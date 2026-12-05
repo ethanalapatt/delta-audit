@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delta-audit"
+version = "0.1.0"
+description = "Typed warehouse snapshot reconciliation and verified CDC replay"
+requires-python = ">=3.10"
+dependencies = ["duckdb>=1.4,<2"]
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.scripts]
+delta-audit = "delta_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
